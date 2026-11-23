@@ -30,7 +30,7 @@ export function Block({ colorIndex, onClick, isTargeted, isHinted, showFinger, i
         style === 'popit' && "tile-popit",
         style === 'classic' && "tile-classic",
         style === 'glass' && "tile-glass",
-        isTargeted ? "popit-tile-active z-10 brightness-110" : "hover:brightness-105",
+        isTargeted ? "popit-tile-active z-10 brightness-110 opacity-60" : "hover:brightness-105",
         isPopping && "animate-dissolve pointer-events-none z-20"
       )}
       style={{ 
