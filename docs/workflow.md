@@ -8,23 +8,36 @@ Before writing code, define the scope of your change:
 - **UI/UX**: Changes to components in `src/components/game/`.
 - **AI/Genkit**: Changes to flows in `src/ai/flows/`.
 
-## 2. Recommended Workflow
+## 2. Working with Branches (Git & GitHub)
+If you move this project to a local Git environment or GitHub, use these commands to manage your work:
+
+### Switching Branches on GitHub (Web)
+1. Navigate to your repository page.
+2. Click the **Branch** dropdown button (near the top left of the file browser).
+3. Search for or select the branch name you wish to switch to.
+
+### Switching Branches in Terminal
+- **View all branches**: `git branch -a`
+- **Switch to an existing branch**: `git checkout <branch-name>`
+- **Create and switch to a new branch**: `git checkout -b <new-branch-name>`
+- **Pull latest changes from a branch**: `git pull origin <branch-name>`
+
+## 3. Recommended Prototyping Workflow
 Since this environment applies changes directly to your files:
 1. **Request the Change**: Tell the AI partner what you want to build (e.g., "Add a daily challenge mode").
 2. **Review the Plan**: The AI will provide an XML plan. Review the description to ensure it aligns with your vision.
 3. **Verify Implementation**: Check the modified files to see how the logic was integrated.
 
-## 3. Versioning & Tracking
+## 4. Versioning & Tracking
 - **Changelog**: Update `CHANGELOG.md` whenever you complete a significant feature.
 - **Versions History**: Update `docs/versions-history.md` for major milestones.
-- **Tags**: If you were using local Git, you would run `git checkout -b feature/your-feature-name`.
 
-## 4. Testing Genkit
+## 5. Testing Genkit
 If you are modifying AI logic:
 1. Run `npm run genkit:dev` to open the Developer UI.
 2. Test your flows in the browser to ensure the LLM responses are structured correctly before integrating them into the UI.
 
-## 5. Deployment Previews
+## 6. Deployment Previews
 - Use `npm run build` to ensure the project compiles without TypeScript errors.
 - Generate platform archives (e.g., `npm run build:vk`) to verify that SDK injection works as expected.
 
