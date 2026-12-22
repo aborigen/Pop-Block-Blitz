@@ -22,6 +22,12 @@ If you move this project to a local Git environment or GitHub, use these command
 - **Create and switch to a new branch**: `git checkout -b <new-branch-name>`
 - **Pull latest changes from a branch**: `git pull origin <branch-name>`
 
+### Pushing to a Specific Branch
+To send your local changes to a specific branch on GitHub:
+- **Push to an existing branch**: `git push origin <branch-name>`
+- **Push and set upstream (for new branches)**: `git push -u origin <branch-name>`
+  - *Note: Using `-u` links your local branch to the remote one, allowing you to simply use `git push` in the future.*
+
 ## 3. Recommended Prototyping Workflow
 Since this environment applies changes directly to your files:
 1. **Request the Change**: Tell the AI partner what you want to build (e.g., "Add a daily challenge mode").
