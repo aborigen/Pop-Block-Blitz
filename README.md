@@ -11,6 +11,12 @@ A satisfying, hyper-casual block popping game built with Next.js, featuring AI-d
 - **Static Export Ready**: Configured for `next export`, making it easy to host on any static web provider.
 - **Distribution Scripts**: One-click build scripts for major hypercasual platforms with automatic SDK injection.
 
+## Getting Started with New Features
+To start a new branch of development or add a feature:
+1. **Consult the Workflow**: Read `docs/workflow.md` for the recommended development process.
+2. **Ask the Prototyper**: Simply describe your request to the AI coding partner.
+3. **Update Documentation**: Track your changes in `CHANGELOG.md` and `docs/versions-history.md`.
+
 ## Build & Distribution
 
 ### Standard Build
